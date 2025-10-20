@@ -7,53 +7,47 @@
      scroll-behavior: smooth;
 }
 
-
-.container {
-     max-width: 1210px;
-     width: 100%;
-     margin: 0 auto;
-}
-
 body {
-     width: 100%;
      font-family: "Poppins", sans-serif;
-     height: 100dvh;
-     background-color: white;
+     width: 1520px;
+     background: white;
 }
 
+/* bagian main */
 main {
-     max-width: auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
      width: 100%;
-     margin: 0 auto;
      overflow: hidden;
 }
 
+/* bagian header */
 header {
      width: 100%;
-     background-color: white;
      position: fixed;
+     z-index: 10;
+     background: white;
      box-shadow: 0 10px 10px rgb(232, 228, 228);
-
 }
 
+/* pembungkus navbar*/
 .navbar-wrapper {
      width: 100%;
      display: flex;
      justify-content: space-around;
-     align-items: center;
-     padding: 20px 0;
-
+     padding: 16px 12px;
 }
 
 .navbar-wrapper h1 {
-     font-size: 21px;
+     font-size: 20px;
 }
 
 .navbar-wrapper ul {
      display: flex;
      align-items: center;
+     list-style: none;
      gap: 24px;
-     list-style-type: none;
      margin-left: auto;
 }
 
@@ -64,16 +58,18 @@ header {
 }
 
 .navbar-wrapper ul li a:hover {
-     color: #3A86FF;
+     color: #0062FF;
+     transition: 0.2s;
 }
 
+/* pembungkus button*/
 .wrapper-button-navbar {
      margin-left: 32px;
 }
 
 .wrapper-button-navbar button {
-     background: transparent;
      padding: 10px 16px;
+     background-color: transparent;
      border: 2px solid #2203E4;
      color: #2203E4;
      font-size: 16px;
@@ -87,21 +83,20 @@ header {
      transition: 0.2s;
 }
 
+/* pembungkus utama halaman awal*/
 .hero-section {
-     padding-top: 90px;
-     width: 100%;
-     background-color: #fff;
-}
-
-.hero-wrapper {
+     padding-top: 96px;
+     height: 700px;
+     width: 1100px;
+     background-color: #ffff;
      display: flex;
      align-items: center;
-     gap: 48px;
-     padding: 60px 0;
-
 }
 
+/* pembungkus konten hero*/
 .wrapper-hero-content {
+     width: 631px;
+     height: 188px;
      display: flex;
      flex-direction: column;
      gap: 24px;
@@ -117,46 +112,130 @@ header {
      font-weight: 400;
 }
 
+.hero-section img {
+     display: flex;
+     flex-direction: column;
+     position: relative;
+     left: 48px;
+}
+
+/* pembungkus button*/
 .wrapper-hero-button {
      display: flex;
      flex-direction: row;
-     align-items: center;
-     justify-content: flex-start;
      gap: 24px;
 }
 
-.wrapper-hero-button button {
-     border: none;
-     cursor: pointer;
-     font-weight: 600;
-     font-size: 14px;
-     transition: 0.2s ease-in-out;
-}
-
-/* Tombol Authors */
+/* button authors*/
 .wrapper-hero-button .authors {
+     width: 94px;
+     height: 40px;
      background: #0062FF;
      color: white;
-     width: 120px;
-     height: 42px;
+     border: 2px solid #0062FF;
+     font-size: 16px;
+     cursor: pointer;
 }
 
 .wrapper-hero-button .authors:hover {
      background: #2203E4;
+     color: white;
+     border: 2px solid #2203E4;
+     transition: 0.2s;
 }
 
-/* Tombol Check demo */
+/* button check demo*/
 .wrapper-hero-button .check-demo {
+     width: 120px;
+     height: 40px;
      background: transparent;
      color: #575757;
      border: 2px solid #575757;
-     width: 120px;
-     height: 42px;
+     font-size: 16px;
+     cursor: pointer;
 }
 
 .wrapper-hero-button .check-demo:hover {
      background: #575757;
      color: white;
+     border: 2px solid #575757;
+     transition: 0.2s ease;
+}
+
+.hero-wrapper img {
+     display: flex;
+     width: 480px;
+     height: 460px;
+}
+
+/* pembungkus author*/
+.author-section {
+     width: 1190px;
+     /* height: 304px; */
+     display: flex;
+     align-items: center;
+     flex-direction: column;
+     /* padding-top: 30px; */
+     border: 2px solid black;
+}
+
+.author-container {
+     display: flex;
+     width: 1190px;
+     /* height: 175px; */
+     border: 2px solid rgb(255, 44, 44);
+     margin-top: 36px;
+}
+
+.wrapper-foto-author {
+     display: flex;
+     width: 841px;
+     border: 2px solid rgb(12, 255, 73);
+     gap: 34px;
+}
+
+.wrapper-foto {
+     width: 162px;
+     height: 150px;
+     border: 2px solid rgb(17, 43, 244);
+}
+
+.wrapper-foto img {
+     width: 150px;
+     height: 150px;
+     border: 3px solid #2203E4;
+     border-radius: 100%;
+     object-fit: cover;
+}
+
+.wrapper-author-content-icon {
+     border: 2px solid rgb(17, 255, 0);
+     width: 645px;
+}
+
+.wrapper-author-content-icon {
+     display: flex;
+     flex-direction: column;
+
+}
+
+.wrapper-author-content {
+     border: 2px solid rgb(128, 0, 0);
+}
+
+.wrapper-author {
+     border: 2px solid rgb(220, 109, 254);
+}
+
+.wrapper-icon-media-sosial {
+     display: flex;
+     flex-direction: row;
+     border: 3px solid rgb(255, 10, 10);
+}
+
+.wrapper-icon-media-sosial img {
+     width: 22px;
+     height: 22px;
 }
 
 /* pembungkus utama bagian opinions */
