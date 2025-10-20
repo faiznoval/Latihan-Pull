@@ -116,28 +116,29 @@ header {
      font-size: 16px;
      font-weight: 400;
 }
+
 .wrapper-hero-button {
-  display: flex;              
-  flex-direction: row;        
-  align-items: center;        
-  justify-content: flex-start;
-  gap: 24px;                  
+     display: flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: flex-start;
+     gap: 24px;
 }
 
 .wrapper-hero-button button {
-  border: none;
-  cursor: pointer;
-  font-weight: 600;
-  font-size: 14px;
-  transition: 0.2s ease-in-out;
+     border: none;
+     cursor: pointer;
+     font-weight: 600;
+     font-size: 14px;
+     transition: 0.2s ease-in-out;
 }
 
 /* Tombol Authors */
 .wrapper-hero-button .authors {
-  background: #0062FF;
-  color: white;
-  width: 120px;
-  height: 42px;
+     background: #0062FF;
+     color: white;
+     width: 120px;
+     height: 42px;
 }
 
 .wrapper-hero-button .authors:hover {
@@ -146,14 +147,282 @@ header {
 
 /* Tombol Check demo */
 .wrapper-hero-button .check-demo {
-  background: transparent;
-  color: #575757;
-  border: 2px solid #575757;
-  width: 120px;
-  height: 42px;
+     background: transparent;
+     color: #575757;
+     border: 2px solid #575757;
+     width: 120px;
+     height: 42px;
 }
 
-.wrapper-hero-button .check-demo:hover{
-background: #575757;
-color: white;
+.wrapper-hero-button .check-demo:hover {
+     background: #575757;
+     color: white;
+}
+
+/* pembungkus utama bagian opinions */
+.opinions-section {
+     background: #FFBE0B;
+     height: 499px;
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     text-align: center;
+     padding-top: 67px;
+     scroll-margin-top: 50px;
+}
+
+.opinions-section h2 {
+     font-size: 36px;
+     font-weight: 600;
+     margin-bottom: 12px;
+}
+
+.opinions-section p {
+     font-size: 16px;
+     font-weight: 400;
+     color: #575757;
+}
+
+/* pembungkus untuk gabungan 3 kartu  */
+.parent-card-opinions {
+     width: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 42px 0px 67px 0px;
+     gap: 32px;
+}
+
+/* pembungkus kartu  */
+.wrapper-card-opinions {
+     width: 702px;
+     height: 230px;
+     /* border: 2px solid rgb(235, 37, 246); */
+     border-radius: 12px;
+     background: #F3F3F3;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.148);
+     display: flex;
+     align-items: center;
+     gap: 12px;
+     padding: 58px 16px;
+     opacity: 0.5;
+}
+
+.wrapper-card-opinions.active {
+     opacity: 1;
+}
+
+.wrapper-card-opinions img {
+     width: 47px;
+     height: 41px;
+}
+
+/* pembungkus nama, bintang, komentar  */
+.card-username-star-message {
+     display: flex;
+     flex-direction: column;
+     gap: 16px;
+     width: 611px;
+}
+
+/* pembungkus nama, bintang */
+.card-username-star {
+     display: flex;
+     width: 333px;
+     height: 57px;
+     align-items: flex-start;
+     gap: 7px;
+}
+
+.card-username-star img {
+     width: 26px;
+     height: 26px;
+     object-fit: cover;
+}
+
+/* pembungkus nama, pekerjaan */
+.card-username-job {
+     display: flex;
+     flex-direction: column;
+     align-items: start;
+}
+
+.card-username-job h3 {
+     font-size: 27px;
+     font-weight: 600;
+     line-height: 1;
+}
+
+.card-username-job h4 {
+     font-size: 21px;
+     font-weight: 500;
+}
+
+/* pembungkus pesan */
+.card-commentar {
+     display: flex;
+     text-align: left;
+}
+
+/* bagian footer */
+footer {
+     display: flex;
+     justify-content: center;
+     padding-top: 89px;
+}
+
+/* pembungkus utama bagian footer */
+.footer-container {
+     width: 952px;
+     height: 745px;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     margin-bottom: 130px;
+}
+
+.footer-container h2 {
+     font-size: 36px;
+     font-weight: 600;
+     margin-bottom: 12px;
+}
+
+.footer-container p {
+     font-size: 16px;
+     font-weight: 400;
+     color: #575757;
+     text-align: center;
+}
+
+.parent-detail-and-picture {
+     display: flex;
+     align-items: center;
+     margin: 74px 0;
+     width: 100%;
+}
+
+.parent-detail-and-picture img {
+     width: 327px;
+     height: 321px;
+}
+
+.wrapper-detail-and-button {
+     display: flex;
+     flex-direction: column;
+     gap: 16px;
+}
+
+.wrapper-detail-and-button h2 {
+     font-size: 36px;
+     font-weight: 600;
+     color: #2203E4;
+}
+
+.wrapper-detail-and-button p {
+     font-size: 16px;
+     font-weight: 400;
+     color: #575757;
+}
+
+.wrapper-detail-and-button button {
+     font-size: 16px;
+     width: 122px;
+     height: 39px;
+     padding: 10px 16px;
+     background-color: #0062FF;
+     border: none;
+     color: white;
+}
+
+.wrapper-detail-and-button button:hover {
+     background: #2203E4;
+     cursor: pointer;
+}
+
+.star-and-review {
+     display: flex;
+     align-items: center;
+     gap: 17px;
+}
+
+.star-and-review img {
+     width: 26px;
+     height: 26px;
+     object-fit: cover;
+}
+
+.form-diskon {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     width: 508px;
+     height: 183px;
+     padding-bottom: 28p0x;
+}
+
+.form-diskon h3 {
+     font-size: 27px;
+     font-weight: 600;
+}
+
+.masukkan-email {
+     display: flex;
+     flex-direction: column;
+     gap: 14px;
+     margin-top: 28px;
+}
+
+/* bagian textbox */
+.masukkan-email input {
+     width: 508px;
+     height: 70px;
+     background: #3A86FF33;
+     border: transparent;
+     border-radius: 12px;
+     outline: none;
+}
+
+/* tulisan placeholder */
+.masukkan-email input::placeholder {
+     font-size: 16px;
+     font-weight: 400;
+     color: #2203E4;
+     padding-left: 24px;
+}
+
+/* textbox ketika sedang di tekan */
+.masukkan-email input:focus {
+     font-size: 16px;
+     font-weight: 400;
+     color: #2203E4;
+     padding-left: 24px;
+}
+
+/* textbox ketika sedang di tekan tulisan di placeholder akan menghilang */
+.masukkan-email input:focus::placeholder {
+     color: transparent;
+}
+
+/* Setelah fokus hilang tapi input masih berisi teks */
+.masukkan-email input:not(:placeholder-shown) {
+     color: #2203E4;
+     font-size: 16px;
+     font-weight: 400;
+     padding-left: 24px;
+}
+
+.masukkan-email button {
+     width: 508px;
+     height: 39px;
+     background: #0062FF;
+     border: transparent;
+     color: white;
+     font-size: 16px;
+     font-weight: 400;
+}
+
+.masukkan-email button:hover {
+     background: #2203E4;
+     cursor: pointer;
+
 }
